@@ -1,5 +1,7 @@
 # にくきゅう喫茶 / Paw Pad Café
 
+Ver. 3.0.0
+
 **Play / 遊ぶ → https://madokanakazawa.github.io/paw-pad-cafe/**
 
 A small 3D town game about an animal café. Take animals in, care for them, and find them a family.
