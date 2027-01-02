@@ -7,6 +7,7 @@
 | Walking and standing motion | CMU Graphics Lab Motion Capture Database | Free to use |
 | Cat voices | Wikimedia Commons: [NoTrip.ogg](https://commons.wikimedia.org/wiki/File:NoTrip.ogg), [Meow of a pleading cat.oga](https://commons.wikimedia.org/wiki/File:Meow_of_a_pleading_cat.oga) | Public domain |
 | Character voices (Japanese) | AI-generated with Irodori-TTS-600M-v3-VoiceDesign, by Chihiro Arata (Aratako). No real person's voice was copied | MIT |
+| Character voices (English) | AI-generated with Chatterbox, by Resemble AI, using our own generated character voices as the reference. No real person's voice was copied | MIT |
 | Book sounds | Kenney, RPG Audio (kenney.nl) | CC0 |
 | Fonts | Zen Maru Gothic, Yusei Magic, Potta One (logo) | OFL 1.1 |
 | Code libraries | three.js, @pixiv/three-vrm | MIT |

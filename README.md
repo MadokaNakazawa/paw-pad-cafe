@@ -1,6 +1,6 @@
 # にくきゅう喫茶 / Paw Pad Café
 
-Ver. 4.5.0
+Ver. 4.6.0
 
 **Play / 遊ぶ → https://madokanakazawa.github.io/paw-pad-cafe/**
 
